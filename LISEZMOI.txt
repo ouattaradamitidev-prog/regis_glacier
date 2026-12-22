@@ -1,0 +1,6 @@
+Maquette Régis Glacier. Ouvrir index.html (connexion internet requise).
+A CONFIRMER : prix, parfums, téléphone, WhatsApp (script.js), horaires, paiement, frais et zones de livraison.
+ENCORE FICTIF, hérité du site d'origine : textes boutique, labo, événements, parfums, livraison.
+MASQUE : chiffres, histoire, équipe (attribut hidden).
+PHOTOS : illustrations Unsplash / Pexels, pas les produits de Régis Glacier.
+PAS PRET POUR LA PRODUCTION : domaine, HTTPS, politique de confidentialité, CGU, page 404, sitemap.
